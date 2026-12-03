@@ -25,14 +25,3 @@ node main.ts
 This writes `entry.png` (1024 × 1024) next to `main.ts`, then checks the
 file is a real PNG of the right size. It needs only Node and Python 3 with
 Pillow; if Pillow is missing it falls back to a plain coloured layout.
-
-
-
-
-
-
-
-
-
-
-
