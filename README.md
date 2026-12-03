@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/2091608355-hub/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/2091608355-hub/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 # The World Today — 3 December 2026
 
 A one-image summary of the world's news of Thursday, 3 December 2026.
@@ -21,3 +25,14 @@ node main.ts
 This writes `entry.png` (1024 × 1024) next to `main.ts`, then checks the
 file is a real PNG of the right size. It needs only Node and Python 3 with
 Pillow; if Pillow is missing it falls back to a plain coloured layout.
+
+
+
+
+
+
+
+
+
+
+
